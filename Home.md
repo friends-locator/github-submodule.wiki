@@ -20,7 +20,7 @@
 
 ### Технические детали проекта: 
 **Backend:** DRF  
-**Frontend:** React  
+**Frontend:** React, карта React Leaflet    
 **PM:** гибкий подход к разработке  
 **UI/UX:** Figma  
 **QA:** Postman, Swagger, DevTools
