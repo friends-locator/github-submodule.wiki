@@ -19,8 +19,8 @@
 Дальнейшее развитие функционала web-приложения предполагает наличие возможности организовывать частные и коммерческие мероприятия.
 
 ### Технические детали проекта: 
-**Backend:** DRF  
-**Frontend:** React, карта React Leaflet    
-**PM:** гибкий подход к разработке  
+**PM:** работа по Scrum  
 **UI/UX:** Figma  
-**QA:** Postman, Swagger, DevTools
+**Frontend:** React, карта React Leaflet  
+**Backend:** DRF  
+**QA:** Postman, Swagger, DevTools  
